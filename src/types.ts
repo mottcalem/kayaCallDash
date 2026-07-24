@@ -28,6 +28,6 @@ export const OUTCOME_LABELS: Record<CallOutcome, string> = {
 }
 
 export const PURPOSE_LABELS: Record<CallPurpose, string> = {
-  acquisition: 'Yeni müşteri',
+  acquisition: 'KC-Pasif',
   retention: 'Elde tutma',
 }

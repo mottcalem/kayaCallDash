@@ -21,7 +21,7 @@ export const calls: CallRecord[] = [
     date: '2026-07-24T07:52:00.000Z',
     phone: '+905382120458',
     customerName: 'Uğur Bey',
-    purpose: 'retention',
+    purpose: 'acquisition',
     outcome: 'transfer',
     durationSec: 142,
     language: 'TR',
@@ -42,5 +42,19 @@ export const calls: CallRecord[] = [
     recording: '/recordings/KC-pasif-EN.wav',
     summary:
       'Müşteri Kaya Club avantajlarını dinledi; fiyat teklifi almak veya puan kullanımı için insan temsilciyle görüşmek istedi. Nazik ve ilgili bir tonla aktarım talebinde bulundu.',
+  },
+  {
+    id: '5',
+    callId: '019f9317-a8c0-7227-a2e0-c8e5f7a1b2c3',
+    date: '2026-07-24T07:47:00.000Z',
+    phone: '+905382120458',
+    customerName: 'Ugur',
+    purpose: 'acquisition',
+    outcome: 'wrong_number',
+    durationSec: 98,
+    language: 'TR',
+    recording: '/recordings/hatali-no.wav',
+    summary:
+      'Aranan numara hatalı. Kişi kendisi değil.',
   },
 ]
