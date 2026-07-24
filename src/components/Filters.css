@@ -1,0 +1,77 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-field input,
+.filter-field select {
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-solid);
+  color: var(--ink);
+  outline: none;
+}
+
+.filter-field input {
+  width: min(260px, 70vw);
+}
+
+.filter-field input:focus,
+.filter-field select:focus {
+  border-color: var(--teal);
+}
+
+.filter-count {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.purpose-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.purpose-legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.purpose-legend span {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}
+
+.purpose-legend strong {
+  color: var(--ink);
+  font-weight: 600;
+}
